@@ -19,16 +19,16 @@ import {
   X,
 } from "lucide-react";
 import { cn } from "@octop/ui";
-import { beginPointerDragSession } from "../../hooks/usePointerDragSession";
+import { beginPointerDragSession } from "@/hooks/usePointerDragSession";
 import type { PanelMode } from "./index";
-import { useDesktopChromeStyle } from "../../hooks/useDesktopChrome";
+import { useDesktopChromeStyle } from "@/hooks/useDesktopChrome";
 import {
   DOCK_WINDOW_CONTROLS_PAD_PX,
   resolveDesktopChromeStyle,
   WINDOW_CONTROLS_SPACER_ATTR,
   windowControlsEndSpacerPx,
-} from "../../utils/desktopChrome";
-import { isDesktopShell } from "../../utils/desktopBridge";
+} from "@/utils/desktopChrome";
+import { isDesktopShell } from "@/utils/desktopBridge";
 
 interface ChatDockPanelShellProps {
   mode: PanelMode;
