@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { Alert, Button, Modal, Spin, Tag, Upload, cn } from "@/ui";
+import { Alert, Button, Modal, Spin, Tag, Upload, cn } from "@octop/ui";
 import {
   Check,
   Download,
